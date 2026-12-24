@@ -57,8 +57,8 @@ For each topic or lab, I aim to include:
 
 - Portfolio: [Add your portfolio URL]
 - LinkedIn: [Add your LinkedIn URL]
-- GitHub: https://github.com/your-username
-- Email: [Add your public contact email]
+- GitHub: https://github.com/sushil-bohara
+- Email: [sushilbohara0001@gmail.com]
 
 ---
 
