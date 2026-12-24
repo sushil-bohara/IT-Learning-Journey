@@ -55,10 +55,10 @@ For each topic or lab, I aim to include:
 
 ## Connect
 
-- Portfolio: [Add your portfolio URL]
-- LinkedIn: [Add your LinkedIn URL]
+- Portfolio: https://sushil-bohara.github.io/sushil-portfolio/
+- LinkedIn: https://www.linkedin.com/in/sushil-bohara-010844297/
 - GitHub: https://github.com/sushil-bohara
-- Email: [sushilbohara0001@gmail.com]
+- Email: sushilbohara0001@gmail.com
 
 ---
 
