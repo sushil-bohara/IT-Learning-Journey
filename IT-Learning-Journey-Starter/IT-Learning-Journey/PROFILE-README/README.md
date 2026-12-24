@@ -26,8 +26,9 @@ I'm interested in computer hardware, laptop troubleshooting, networking, and IT 
 I believe in learning by doing. I document practical tasks, mistakes, solutions, and progress so I can improve step by step.
 
 ## 🔗 Connect
-- Portfolio: [Add your portfolio URL]
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your public email]
+- Portfolio: https://sushil-bohara.github.io/sushil-portfolio/
+- LinkedIn: https://www.linkedin.com/in/sushil-bohara-010844297/
+- GitHub: https://github.com/sushil-bohara
+- Email: sushilbohara0001@gmail.com
 
 *Learning every day. Growing step by step.* 🚀
